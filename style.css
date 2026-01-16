@@ -1,0 +1,95 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Noto Sans KR', sans-serif;
+}
+
+.container {
+    display: flex;
+    width: 400vw;
+    height: 100vh;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none; /* Firefox */
+}
+
+.container::-webkit-scrollbar { display: none; } /* Chrome, Safari */
+
+.section {
+    flex: 0 0 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    scroll-snap-align: start;
+    position: relative;
+    color: #fff;
+}
+
+.content {
+    text-align: center;
+    z-index: 2;
+    padding: 0 10%;
+}
+
+.text-left { align-self: center; margin-right: auto; text-align: left; }
+.text-right { align-self: center; margin-left: auto; text-align: right; }
+
+/* Typography */
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    letter-spacing: 5px;
+    margin: 10px 0;
+    font-weight: 400;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+p {
+    font-size: 1.1rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+/* UI Elements */
+.view-more {
+    display: inline-block;
+    margin-top: 20px;
+    color: #fff;
+    text-decoration: none;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 5px;
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+}
+
+.btn-rsvp {
+    margin-top: 30px;
+    padding: 15px 40px;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.6);
+    color: #fff;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn-rsvp:hover {
+    background: #fff;
+    color: #000;
+}
